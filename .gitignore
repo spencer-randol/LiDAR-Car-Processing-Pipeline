@@ -1,0 +1,4 @@
+.venv
+perception_results/
+data/*
+!data/.gitkeep

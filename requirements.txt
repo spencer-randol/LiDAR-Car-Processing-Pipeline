@@ -1,0 +1,7 @@
+# needs python 12 to run
+matplotlib
+numpy
+opencv-python
+tqdm
+open3d
+pandas
